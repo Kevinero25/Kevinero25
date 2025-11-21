@@ -1,9 +1,8 @@
 <h1 align="center">🚀 Bienvenido/a a mi perfil de GitHub</h1>
 
 <p align="center">
-Soy <strong>Kevin Erazo Romero</strong>, Full Stack Developer con experiencia en 
-<a href="#">Python</a>, <a href="#">JavaScript</a>, <a href="#">React</a> y <a href="#">Flask</a>.  
-Apasionado por crear soluciones útiles, desarrollar proyectos modernos y crecer como profesional cada día.
+Soy <strong>Kevin Erazo Romero</strong>, Full Stack Developer,  
+apasionado por crear soluciones útiles, desarrollar proyectos modernos y crecer como profesional cada día.
 </p>
 
 ---
@@ -42,9 +41,9 @@ Apasionado por crear soluciones útiles, desarrollar proyectos modernos y crecer
 
 <div align="center">
 
-![Kevin GitHub Stats](https://github-readme-stats.vercel.app/api?username=Keviner25&show_icons=true&theme=tokyonight)
+![Kevin GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kevinero25&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Keviner25&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kevinero25&layout=compact&theme=tokyonight)
 
 </div>
 
